@@ -1,0 +1,12 @@
+# Goal
+geometry_msgs/Pose target_pose
+---
+# Result
+bool success
+string message
+float32 total_time
+---
+# Feedback
+float32 distance_to_goal
+
+

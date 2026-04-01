@@ -1,0 +1,7 @@
+---
+uint8 acc_calib_stat 
+uint8 gyro_calib_stat 
+uint8 mag_calib_stat 
+uint8 sys_calib_stat 
+bool success
+string message

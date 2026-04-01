@@ -1,0 +1,4 @@
+---
+bool success
+builtin_interfaces/Duration duration
+string message

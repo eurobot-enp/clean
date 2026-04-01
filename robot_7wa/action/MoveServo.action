@@ -1,0 +1,11 @@
+# Goal
+uint8 servo_id
+float32 angle
+float32 speed
+---
+# Result
+bool success
+string message
+---
+# Feedback
+float32 current_angle

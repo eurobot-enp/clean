@@ -1,0 +1,13 @@
+# Goal
+uint8 stepper_id
+uint16 steps
+float32 speed
+float32 accel
+uint8 direction
+---
+# Result
+bool success
+string message
+---
+# Feedback
+uint8 status
